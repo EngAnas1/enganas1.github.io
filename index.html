@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0D3A42">
+<title>ملف خاص | Private profile</title>
+<link rel="icon" href="weave.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="cv.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main id="lock">
+  <div class="weave"></div>
+  <div data-for="none"><h1>هذا ملف خاص</h1><p>امسح الباركود الموجود في السيرة الذاتية لفتحه.</p><p lang="en" dir="ltr">This profile is private. Scan the QR code on the CV to open it.</p></div>
+  <div data-for="bad"><h1>الرابط غير مكتمل</h1><p>امسح الباركود مرة ثانية، أو انسخ الرابط كاملًا من السيرة.</p><p lang="en" dir="ltr">This link is incomplete. Scan the QR code again, or copy the whole link from the CV.</p></div>
+  <div data-for="net"><h1>تعذّر تحميل الملف</h1><p>تحقق من اتصال الإنترنت ثم حاول مرة ثانية.</p><p lang="en" dir="ltr">The profile did not load. Check your connection and try again.</p></div>
+  <button class="btn" id="again">حاول مرة ثانية | Try again</button>
+</main>
+<div id="app" hidden></div>
+<noscript>فعّل JavaScript لفتح الملف. Turn on JavaScript to open this profile.</noscript>
+</body>
+</html>
