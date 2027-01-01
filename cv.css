@@ -16,7 +16,9 @@ h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;font-weight:80
 .s{position:fixed;inset:0;visibility:hidden;overflow:hidden}
 .s>div{position:absolute;inset:0}
 .dark{color:#fff}
-.big{position:absolute;inset-inline:0;top:14dvh;text-align:center;white-space:nowrap;line-height:1.25}
+.big{position:absolute;inset-inline:0;top:14dvh;text-align:center;white-space:nowrap;line-height:1.25;
+ /* Safari repaints only the box while a title moves, so the box must hold the deep Arabic tails. */
+ padding-block:.5em;margin-block:-.5em;will-change:transform}
 .big span{display:inline-block}.big br{display:none}
 [dir=ltr] .big{letter-spacing:-.03em}
 /* English is set in Times New Roman, as in the CV. Tinos is its twin for phones that lack it. */
@@ -31,7 +33,7 @@ h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;font-weight:80
 .who,.sum{position:absolute;bottom:13dvh;inset-inline-start:5vw;font-size:clamp(1.05rem,1.7vw,1.6rem);font-weight:600;line-height:1.5}
 .sum{inset-inline:auto 5vw;text-align:end}.sum small{display:block;font-weight:400;font-size:.68em;color:#CFE0E1}
 .acts{display:flex;gap:10px;font-size:1rem;margin-top:14px}.acts .btn{padding:8px 20px}
-.t small{position:absolute;bottom:13dvh;inset-inline-start:5vw;max-width:28vw;font-weight:600;line-height:1.6;font-size:clamp(1rem,1.5vw,1.4rem)}
+.t small{position:absolute;text-wrap:balance;bottom:13dvh;inset-inline-start:5vw;max-width:28vw;font-weight:600;line-height:1.6;font-size:clamp(1rem,1.5vw,1.4rem)}
 #s1{background:var(--mist)}#s1 h2{color:var(--petrol)}
 #s3{background:linear-gradient(#071F26 35%,#0F4650 72%,#C9A27A 130%)}#s4,#s7{background:var(--petrol)}
 #s5{background:#F7E4E8}#s5 h2{color:var(--red)}#s2,#s6{background:#fff}#s8{background:var(--red)}
